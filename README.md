@@ -49,18 +49,38 @@ The system can classify facial expressions into emotions like:
 
 ```text
 emotion-recognition-project/
-│
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── schemas.py
+│   │   ├── tracker.py
+│   │   ├── inference.py
+│   │   └── utils.py
+│   ├── weights/
+│   │   └── emotion_net_best.pt
+│   ├── export_onnx.py
+│   ├── requirements.txt
 ├── training/
+│   ├── configs/
+│   │   └── train.yaml
 │   ├── datasets/
+│   │   ├── prepare_metadata.py
+│   │   └── emotion_dataset.py
 │   ├── models/
-│   ├── utils/
-│   └── train.py
-│
-├── checkpoints/
-├── main.py
-├── requirements.txt
-├── README.md
-└── .gitignore
+│   │   ├── emotion_net.py
+│   │   └── losses.py
+│   ├── train.py
+│   └── utils.py
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── EmotionCanvas.jsx
+│   │   ├── api.js
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.js
+└── README.md
+
 ```
 
 ---
