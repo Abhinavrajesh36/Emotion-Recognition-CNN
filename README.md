@@ -149,49 +149,5 @@ Saved Best Model -> checkpoints/emotion_net_best.pt
 
 Abhinav Rajesh
 
----
-
-## License
-
-This project is for educational and research purposes.
 
 ---
-
-# 6. Add Files to Git
-
-```bash
-git add .
-```
-
----
-
-# 7. Commit the Project
-
-```bash
-git commit -m "Initial commit"
-```
-
----
-
-# 8. Connect GitHub Repository
-
-Replace YOUR_USERNAME with your GitHub username.
-
-```bash
-git remote add origin https://github.com/YOUR_USERNAME/emotion-recognition-cnn.git
-```
-
----
-
-# 9. Push to GitHub
-
-```bash
-git branch -M main
-git push -u origin main
-```
-
----
-
-# 10. Done
-
-© Abhinav Rajesh
