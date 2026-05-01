@@ -1,0 +1,28 @@
+# FastAPI backend
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+
+# Image processing
+pillow
+numpy
+opencv-python
+
+# Deep Learning (GPU)
+torch
+torchvision
+torchaudio
+
+# Data augmentation
+albumentations
+
+# ML utilities
+scikit-learn
+
+# ONNX GPU
+onnx
+onnxruntime-gpu
+
+# Face analysis
+insightface

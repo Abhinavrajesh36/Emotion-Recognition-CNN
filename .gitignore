@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# PyTorch models
+*.pt
+*.pth
+checkpoints/
+
+# Dataset
+training/datasets/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
